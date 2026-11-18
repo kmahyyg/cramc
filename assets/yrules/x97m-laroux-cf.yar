@@ -2,7 +2,7 @@ rule VirusX97MLarouxCF {
   meta:
     author     = "kmahyyg@GitHub"
     license    = "CC BY-NC-SA 4.0 International"
-    confidence = "medium"
+    confidence = "high"
 
   strings:
     $comment_m1 = "donwload NEG!!! NoMercyExcelGenerator form NoMercyPage!"

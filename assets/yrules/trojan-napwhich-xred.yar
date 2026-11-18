@@ -10,7 +10,7 @@ rule TrojanNapwhichXred {
   meta:
     author     = "kmahyyg@GitHub"
     license    = "CC BY-NC-SA 4.0 International"
-    confidence = "medium"
+    confidence = "high"
 
   strings:
     $b_download_url  = "0BxsMXGfPIZfSVzUyaHFYVkQxeFk"
